@@ -8,3 +8,6 @@ Strings will use single (') quotes.
 
 ### Function and Variable names
 Should be lowercase with underscores (i_am_a_good_function_name, so_am_i).
+
+### Constants
+All caps separated by underscores (MAX_INT, A_CONSTANT).
