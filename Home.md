@@ -4,4 +4,4 @@ Here you can find resources relevant to the development of the Corpus Christi pr
 
 # Contents
 ## Standards
-[python](https://github.com/corpus-christi/corpus-christi/wiki/Python-standards)
+* [Python](https://github.com/corpus-christi/corpus-christi/wiki/Python-standards)
