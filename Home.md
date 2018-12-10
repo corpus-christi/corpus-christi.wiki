@@ -10,8 +10,8 @@ Here you can find resources relevant to the development of the Corpus Christi pr
 
 
 ## Learning
-* [JavaScript Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/JS-Tutorials) (In Progress)
-* [Vue.js Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/Vuejs-Tutorials) (In Progress)
-* [Python Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/Python-Tutorials) (In Progress)
-* [Git Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/Git-Tutorials) (In Progress)
-* [How do I do things Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/how-to-do-things) (In Progress)
+* [[JavaScript Tutorials|JS-Tutorials]] (In Progress)
+* [[Vue.js Tutorials|Vuejs-Tutorials]] (In Progress)
+* [[Python Tutorials|Python-Tutorials]] (In Progress)
+* [[Git Tutorials|Git-Tutorials]] (In Progress)
+* [[How do I do things Tutorials|how-to-do-things]] (In Progress)
