@@ -5,7 +5,7 @@ First, get familiar with these docs (or at least know where they are):
 * [Tech Stack](https://github.com/corpus-christi/corpus-christi/blob/master/doc/tech-stack.md)
   * TL;DR - UI people should know Vue, API people should know Flask, DB people should know PostgreSQL
 * [Software Development Methodology](https://github.com/corpus-christi/corpus-christi/blob/master/doc/sdm.md)
-  * TL;DR - We work on teams on different projects. All day.
+  * TL;DR - we work on teams on different projects. All day.
 * [Developing Corpus Christi](https://github.com/corpus-christi/corpus-christi/blob/master/doc/develop.md)
   * TL;DR - get Python, Node, and yarn/npm
 * [Tool Chain](https://github.com/corpus-christi/corpus-christi/blob/master/doc/tool-chain.md)
