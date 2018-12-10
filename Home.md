@@ -4,5 +4,14 @@ Here you can find resources relevant to the development of the Corpus Christi pr
 
 # Contents
 ## Standards
-* [Python](https://github.com/corpus-christi/corpus-christi/wiki/Python-standards)
-* [Coding](https://github.com/corpus-christi/corpus-christi/wiki/Coding-standards)
+* [[Coding|Coding-standards]]
+* [[Python|Python-standards]]
+* [[JavaScript|JS-standards]]
+
+
+## Learning
+* [JavaScript Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/JS-Tutorials) (In Progress)
+* [Vue.js Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/Vuejs-Tutorials) (In Progress)
+* [Python Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/Python-Tutorials) (In Progress)
+* [Git Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/Git-Tutorials) (In Progress)
+* [How do I do things Tutorials](https://github.com/corpus-christi/corpus-christi/wiki/how-to-do-things) (In Progress)
