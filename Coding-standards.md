@@ -8,6 +8,17 @@ There are right ways to name things, and wrong ways to name things. Make sure th
 * Concise (i_am_an_example_of_a_non_concise_variable_name vs. non_concise_example)
 * Descriptive (x vs. is_active) 
 * Not repetitive (name_string vs. name (string is implied by the name))
+* When writing Python, use lower_case_with_underscores
+* When writing JavaScript, use lowerCamelCase
+* For all class constructors or class names, use UpperCamelCase
+* Constants should be declared with UPPER_CASE_WITH_UNDERSCORES
 
 # Comments
-Don't write them. You're code should be self explanatory enough through the methods mentioned earlier. 
+In general, don't write them. You're code should be self explanatory enough through the methods mentioned earlier. The necessity of comments is usually a sign that something is not written correctly or descriptively enough. Use with caution.
+
+# Magic Numbers
+Any numbers that show up in code must either:
+* be 1
+* be 0
+* make sense right away
+* be switched with a constant variable
