@@ -13,10 +13,9 @@ First, get familiar with these docs (or at least know where they are):
 
 # Contents
 ## Standards
-* [[Coding|Coding-Standards]]
-* [[Python|Python-Standards]]
-* [[JavaScript|JS-Standards]]
-
+* [[Coding|Coding-Standards]] (In Progress)
+* [[Python|Python-Standards]] (In Progress)
+* [[JavaScript|JS-Standards]] (In Progress)
 
 ## Learning
 ### UI
