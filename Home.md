@@ -1,6 +1,7 @@
 Welcome to the Corpus Christi wiki!
 
 Here you can find resources relevant to the development of the Corpus Christi project. Find tutorials for the tools in the tool chain, or articles on best practices or neat tricks. There are also a few pages that set forth the coding standards that will be used in this project.
+
 First, get familiar with these docs (or at least know where they are):
 * [Tech Stack](https://github.com/corpus-christi/corpus-christi/blob/master/doc/tech-stack.md)
   * TL;DR - UI people should know Vue, API people should know Flask, DB people should know PostgreSQL
