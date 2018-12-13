@@ -1,5 +1,4 @@
 ## Your first VueJS app.
-* [Vue.js 2.0 In 60 Minutes](http://www.youtube.com/watch?v=z6hQqgvGI4Y) (1:01:46)
 * [Why Vue?](https://www.youtube.com/watch?v=p1iLqZnZPdo) (6:10)
 
 Videos are nice, but you'll learn much more by working through this tutorial.
