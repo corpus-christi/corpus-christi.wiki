@@ -13,3 +13,7 @@ The path to understanding Vue:
 * [[Vue I18n]]
 * [[Vue CLI]]
 * [[webpack]]
+
+Bonus:
+* [[What is JSON]]
+* [[Quick API/DB with json-server]]
