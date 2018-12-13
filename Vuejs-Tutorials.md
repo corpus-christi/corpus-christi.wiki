@@ -15,5 +15,5 @@ The path to understanding Vue:
 * [[webpack]]
 
 Bonus:
-* [[What is JSON]]
+* [[What is JSON?]]
 * [[Quick API/DB with json-server]]
