@@ -59,4 +59,63 @@ You see me storing ```10``` for under the property of ```x``` above. You can sto
 }
 ```
 #### Strings
-Pretty self-explanatory, but with a couple things to note. Escape Characters
+Pretty self-explanatory, but with a couple things to note. The escape character is ```\```, and should pretty much only be used to include ```"``` and ```\``` in the string.
+
+Let's store the string ```It's a \, known as "backslash"``` with the key ```desc```.
+```
+{
+  "desc": "It's a \\, known as \"backslash\""
+}
+```
+
+### Objects
+Yes, you can store objects within objects.
+```
+{
+  "first_name": "John Smith"
+  "dog": {
+    "name": "Fido"
+  }
+}
+```
+
+Within JavaScript, you can create objects by having them reference other objects. Thus, you can make self-referential objects.
+```
+var a = {};
+a.child = a; // now a has a property "child" that references itself.
+```
+This kind of thing would result in an infinitely long string. ```JSON.parse``` will give you an error if you try to parse that.
+
+### Arrays
+Put any of the above things in arrays.
+```
+{
+  "first_name": "John Smith"
+  "superpowers": [
+    "likable",
+    "kind",
+    "funny"
+  ]
+}
+```
+```
+{
+  "people": [
+    {"name": "John Smith"},
+    {"name": "Jane Doe"},
+    {"name": "Tom Nurkkala"}
+  ]
+}
+```
+The outer most thing doesn't need to be an object. It doesn't seem very useful to make it a number or string, but having it be an array is sometimes what you want.
+```
+// people.json
+
+[
+  {"name": "John Smith"},
+  {"name": "Jane Doe"},
+  {"name": "Tom Nurkkala"}
+]
+```
+
+Next: Leverage your JSON knowledge to create a [[Quick API/DB with json-server]].
