@@ -56,6 +56,7 @@ That's basically the idea of computed values. If you have data, and want to disp
 
 ## Methods
 [Official docs](https://vuejs.org/v2/guide/events.html)
+
 Here's a simple example of using a method.
 ```
 <div id="my-app">
