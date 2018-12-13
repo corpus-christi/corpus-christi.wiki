@@ -8,3 +8,4 @@ Most of these are outside resources, maybe I'll take the time to replace some of
 * [Promises](https://developers.google.com/web/fundamentals/primers/promises)
 * [[Developing in JavaScript]]
 * [```fetch```](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+* [[What is JSON?]]
