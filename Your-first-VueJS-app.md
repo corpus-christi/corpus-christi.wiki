@@ -117,3 +117,5 @@ Main takeaways:
  * Special Vue attributes (directives) also know about them and help us do cool things.
 
 Now you know the basics! Make sure to check out the [docs](https://vuejs.org/v2/guide/)!
+
+Next lesson: [[Computed Values and Methods]]
