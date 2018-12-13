@@ -79,7 +79,7 @@ var app = new Vue({
 ```
 
 ## Loops and conditionals
-The following is a quick example to look at, displaying how we can use ```v-for``` and ```v-if``` to accomplish some simple things. You can probably figure out the syntax and usage of these two attributes just by looking.
+The following is a quick example to look at, displaying how we can use the special Vue attributes ```v-for``` and ```v-if``` to accomplish some simple things. You can probably figure out the syntax and usage of these two attributes just by looking.
 ```
 <div id="my-app">
   <input type="checkbox" v-model="visible"> Show
@@ -112,6 +112,6 @@ Main takeaways:
  * Vue lets us easily bind JavaScript variables to things on the DOM.
  * The Vue app lives inside a targeted element.
  * The html app element knows about keys on the data object passed into Vue.
- * Special Vue attributes also know about them and help us do cool things.
+ * Special Vue attributes (directives) also know about them and help us do cool things.
 
 Now you know the basics! Make sure to check out the [docs](https://vuejs.org/v2/guide/)!
