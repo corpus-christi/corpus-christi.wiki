@@ -1,4 +1,6 @@
 ## Your first VueJS app.
+If long videos are your thing, try this one out.
+[Vue.js 2.0 In 60 Minutes](http://www.youtube.com/watch?v=z6hQqgvGI4Y) (1:01:46)
 [Why Vue?](https://www.youtube.com/watch?v=p1iLqZnZPdo) (6:10)
 
 Forget npm, cli-tools, webpack, and whatever else for now (or if you don't know them yet, don't worry about them yet). We can still do cool things with Vue!
