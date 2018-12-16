@@ -1,7 +1,7 @@
 I'm trying to order this list in the best learning order as well as prioritizing the most important things to know before we go.
 
 The path to understanding Vue:
-* [[Your first VueJS app]]
+* [[Your first Vue.js app]]
 * [[Computed Values and Methods]]
 * [[Making and Using Vue Components]]
 * [[Events and Props]]
