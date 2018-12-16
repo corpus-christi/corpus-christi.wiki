@@ -8,7 +8,7 @@ Standards
 ## Learning
 ### UI
 * [[JavaScript Tutorials|JS-Tutorials]]
-* [[Vue.js Tutorials|Vuejs-Tutorials]]
+* [[Vue.js Tutorials]]
 ### API
 * [[Python Tutorials|Python-Tutorials]]
 * [[Flask Tutorials|Flask-Tutorials]]
