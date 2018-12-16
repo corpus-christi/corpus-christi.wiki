@@ -1,4 +1,3 @@
-# Vue.JS Tutorials
 I'm trying to order this list in the best learning order as well as prioritizing the most important things to know before we go.
 
 The path to understanding Vue:
