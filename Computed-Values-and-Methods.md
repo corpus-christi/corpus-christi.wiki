@@ -26,10 +26,10 @@ var app = new Vue({
 ```
 A few things that maybe don't make sense immediately.
 
-First the new ES6 shortcut for putting functions in objects.
+First, there's new ES6 shortcut for putting functions in objects.
 Now, we can take this
 ```
-obj = {
+var obj = {
   x: 1,
   update: function() {
     this.x += 1;
@@ -38,9 +38,9 @@ obj = {
 ```
 and turn it into this
 ```
-obj = {
+var obj = {
   x: 1,
-  update() {
+  update() { // yay! this line is shorter
     this.x += 1;
   }
 }
