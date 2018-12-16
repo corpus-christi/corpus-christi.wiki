@@ -1,6 +1,7 @@
-* [Why Vue?](https://www.youtube.com/watch?v=p1iLqZnZPdo) (6:10)
-
+[Why Vue?](https://www.youtube.com/watch?v=p1iLqZnZPdo) (6:10)
 Videos are nice, but you'll learn much more by working through this tutorial.
+
+(~5 min. read)
 
 Forget npm, cli-tools, webpack, and whatever else for now (or if you don't know them yet, don't worry about them yet). We can still do cool things with Vue!
 Create a new html file and import vue.js from the cdn.
