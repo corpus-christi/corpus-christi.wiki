@@ -1,4 +1,3 @@
-## Your first VueJS app.
 * [Why Vue?](https://www.youtube.com/watch?v=p1iLqZnZPdo) (6:10)
 
 Videos are nice, but you'll learn much more by working through this tutorial.
