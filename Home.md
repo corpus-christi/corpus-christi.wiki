@@ -21,7 +21,7 @@ First, get familiar with these docs (or at least know where they are)
 ## Learning
 ### UI
 * [[JavaScript Tutorials|JS-Tutorials]] (In Progress)
-* [[Vue.js Tutorials|Vuejs-Tutorials]] (In Progress)
+* [[Vue.js Tutorials]] (In Progress)
 ### API
 * [[Python Tutorials|Python-Tutorials]] (In Progress)
 * [[Flask Tutorials|Flask-Tutorials]] (In Progress)
